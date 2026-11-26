@@ -1,19 +1,21 @@
 {
   "files": {
-    "main.css": "/portfolio/static/css/main.65e0bd6b.css",
-    "main.js": "/portfolio/static/js/main.1d1c775b.js",
+    "main.css": "/portfolio/static/css/main.f12f887a.css",
+    "main.js": "/portfolio/static/js/main.8e5f6a44.js",
     "static/js/453.304020b3.chunk.js": "/portfolio/static/js/453.304020b3.chunk.js",
+    "static/media/falcon_demo.gif": "/portfolio/static/media/falcon_demo.2f7a9b6fd5b7659b8c8a.gif",
     "static/media/DL_app.png": "/portfolio/static/media/DL_app.d178b9c5103a122147c0.png",
     "static/media/ms_app.png": "/portfolio/static/media/ms_app.8a67e25d83e08ff6b1ae.png",
     "static/media/ecom_app.png": "/portfolio/static/media/ecom_app.8bed1b913e0570ac590c.png",
+    "static/media/falcon_screens.png": "/portfolio/static/media/falcon_screens.dd3f0952f3e01152f068.png",
     "static/media/idfc_app.png": "/portfolio/static/media/idfc_app.fa9066adcffade833be6.png",
     "index.html": "/portfolio/index.html",
-    "main.65e0bd6b.css.map": "/portfolio/static/css/main.65e0bd6b.css.map",
-    "main.1d1c775b.js.map": "/portfolio/static/js/main.1d1c775b.js.map",
+    "main.f12f887a.css.map": "/portfolio/static/css/main.f12f887a.css.map",
+    "main.8e5f6a44.js.map": "/portfolio/static/js/main.8e5f6a44.js.map",
     "453.304020b3.chunk.js.map": "/portfolio/static/js/453.304020b3.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.65e0bd6b.css",
-    "static/js/main.1d1c775b.js"
+    "static/css/main.f12f887a.css",
+    "static/js/main.8e5f6a44.js"
   ]
 }
