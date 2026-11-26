@@ -10,7 +10,7 @@ const initials = (title) =>
     .join('');
 
 function FeaturedCard({ project }) {
-  const { title, client, category, description, highlights, tech, link, linkLabel, accent } = project;
+  const { title, client, category, description, highlights, tech, link, linkLabel, links, media, accent } = project;
   return (
     <article className={`card featured accent-${accent}`}>
       <div className="featured__head">
@@ -20,6 +20,28 @@ function FeaturedCard({ project }) {
           <h3 className="featured__title">{title}</h3>
         </div>
       </div>
+      {media && (
+        <figure className="featured__media">
+          <img
+            className="featured__media-main"
+            src={media.gif}
+            alt={media.alt}
+            loading="lazy"
+            decoding="async"
+          />
+          {media.screens && (
+            <a
+              className="featured__media-thumb"
+              href={media.screens}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`${title} screenshots (opens full size)`}
+            >
+              <img src={media.screens} alt="" loading="lazy" decoding="async" />
+            </a>
+          )}
+        </figure>
+      )}
       <p className="featured__desc">{description}</p>
       <ul className="checklist checklist--compact">
         {highlights.map((h) => (
@@ -31,7 +53,22 @@ function FeaturedCard({ project }) {
           <li key={t} className="chip chip--sm">{t}</li>
         ))}
       </ul>
-      {link && (
+      {links && (
+        <div className="featured__actions">
+          {links.map(({ label, href, primary }) => (
+            <a
+              key={href}
+              className={`btn ${primary ? 'btn--primary' : 'btn--ghost'}`}
+              href={href}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {label}
+            </a>
+          ))}
+        </div>
+      )}
+      {!links && link && (
         <a className="featured__link" href={link} target="_blank" rel="noopener noreferrer">
           {linkLabel || 'View app'} →
         </a>

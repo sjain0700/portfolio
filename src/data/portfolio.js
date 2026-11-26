@@ -2,7 +2,7 @@
 
 export const profile = {
   name: 'Sunil Kumar Jain',
-  role: 'Senior Mobile Apps Engineer · Tech Lead',
+  role: 'Senior Mobile Apps Engineer & Tech Lead · React Native · Native iOS & Android · AI',
   tagline:
     '15 years building React Native apps, Flutter, native iOS, native Android and  — now with Generative AI in both the products I build and the way I build them.',
   location: 'Dubai, UAE · Open to Abu Dhabi',
@@ -96,6 +96,30 @@ export const leadership = [
 
 // Featured projects get a larger card with highlights.
 export const featuredProjects = [
+  {
+    id: 'falcon-airways',
+    title: 'Falcon Airways',
+    client: 'Personal project',
+    category: 'Hybrid airline app (Ionic-Angular + Capacitor)',
+    description:
+      'One codebase for web, iOS and Android: booking, hosted payment, web check-in, QR boarding pass, live flight status, AI travel assistant and English/Arabic RTL.',
+    highlights: [
+      'Secure WebView bridge: one web module runs in an iframe, iOS WKWebView or Android WebView with URL allowlisting, origin checks and message validation',
+      'Custom Capacitor plugin in Kotlin and Swift',
+      'CI/CD with GitHub Actions; built with AI-assisted development',
+    ],
+    tech: ['Ionic', 'Angular', 'Capacitor', 'TypeScript', 'Kotlin', 'Swift', 'WebView'],
+    media: {
+      gif: require('../assets/falcon_demo.gif'),
+      screens: require('../assets/falcon_screens.png'),
+      alt: 'Falcon Airways app demo: booking, check-in and boarding pass flow',
+    },
+    links: [
+      { label: 'Live demo', href: 'https://jainsunil074-oss.github.io/falcon-airways-ionic-angular/', primary: true },
+      { label: 'GitHub', href: 'https://github.com/jainsunil074-oss/falcon-airways-ionic-angular' },
+    ],
+    accent: 'blue',
+  },
   {
     id: 'danube-one',
     title: 'Danube One',

@@ -448,6 +448,52 @@ img {
   text-decoration: underline;
 }
 
+.featured__media {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  height: 300px;
+  margin: 0 0 16px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-alt);
+}
+
+.featured__media-main {
+  display: block;
+  height: 100%;
+  width: auto;
+  aspect-ratio: 300 / 649;
+  border-radius: 8px;
+}
+
+.featured__media-thumb {
+  height: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.15s;
+}
+
+.featured__media-thumb:hover {
+  transform: translateY(-2px);
+}
+
+.featured__media-thumb img {
+  display: block;
+  height: 100%;
+  width: auto;
+  aspect-ratio: 1234 / 1736;
+}
+
+.featured__actions {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
 .app-icon {
   flex-shrink: 0;
   width: 52px;
