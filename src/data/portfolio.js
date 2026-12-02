@@ -30,11 +30,19 @@ export const about = [
 
 export const aiWork = {
   intro:
-    'I use Generative AI both inside the products I ship and in my day-to-day engineering workflow.',
+    'I use Generative AI both inside the products I ship and in my day-to-day engineering workflow. Through the AI Engineering Accelerator I have built RAG, multi-agent and multi-provider LLM apps.',
   points: [
     {
-      title: 'Chat-with-Docs (RAG assistant)',
-      text: 'A retrieval-augmented assistant: React Native chat app, Node.js backend and a local LLM served through Ollama.',
+      title: 'Chat with Docs (RAG)',
+      text: 'Ask questions of business documents from a mobile app. A TypeScript API parses, chunks, embeds and searches the files, and answers cite page numbers.',
+    },
+    {
+      title: 'OpsPilot AI (multi-agent)',
+      text: 'LangGraph agents classify incidents, propose fixes and raise Jira tickets and Slack updates. Built in a 24-hour hackathon.',
+    },
+    {
+      title: 'SJ Chat Studio (LLM apps)',
+      text: 'A ChatGPT-style app with a FastAPI backend, a React front end and the OpenAI API, deployed on Render.',
     },
     {
       title: 'Design-to-code with Figma MCP',
@@ -58,19 +66,31 @@ export const skills = [
   },
   {
     group: 'Languages',
-    items: ['JavaScript (ES6+)', 'TypeScript', 'Dart', 'Objective-C', 'Java', 'Kotlin'],
+    items: ['JavaScript (ES6+)', 'TypeScript', 'Python', 'Dart', 'Objective-C', 'Java', 'Kotlin'],
   },
   {
     group: 'Backend & Data',
-    items: ['NestJS', 'ExpressJS', 'Node.js', 'REST / SOAP', 'Firebase', 'SQLite', 'MySQL', 'CoreData', 'WebSockets'],
+    items: ['NestJS', 'ExpressJS', 'Node.js', 'FastAPI', 'REST / SOAP', 'Firebase', 'SQLite', 'MySQL', 'CoreData', 'WebSockets'],
   },
   {
     group: 'AI',
-    items: ['RAG', 'Ollama / local LLMs', 'Figma MCP', 'GitHub Copilot', 'Cursor', 'Gemini AI'],
+    items: [
+      'LLM APIs (OpenAI, Claude)',
+      'RAG',
+      'Embeddings & vector search',
+      'Multi-agent workflows (LangGraph)',
+      'Prompt engineering',
+      'Ollama / local LLMs',
+      'Slack & Jira API integrations',
+      'Figma MCP',
+      'GitHub Copilot',
+      'Cursor',
+      'Gemini AI',
+    ],
   },
   {
     group: 'Quality & DevOps',
-    items: ['Azure DevOps CI/CD', 'SonarCloud', 'Jest', 'New Relic', 'Unit & UI testing', 'Performance profiling', 'Store releases'],
+    items: ['Docker', 'Render', 'Azure DevOps CI/CD', 'SonarCloud', 'Jest', 'New Relic', 'Unit & UI testing', 'Performance profiling', 'Store releases'],
   },
   {
     group: 'Security & Auth',
@@ -121,6 +141,54 @@ export const featuredProjects = [
     accent: 'blue',
   },
   {
+    id: 'chat-with-docs',
+    title: 'Chat with Docs',
+    client: 'AI Engineering Accelerator',
+    category: 'Generative AI · RAG',
+    description:
+      'Full-stack app for asking questions of business documents. Answers come from the uploaded files and cite their page numbers.',
+    highlights: [
+      'Modular TypeScript REST API: parsing, chunking, embeddings and search',
+      'LLM provider switch: Claude, a local model through Ollama, or retrieval-only',
+      'React Native (Expo) mobile front end',
+    ],
+    tech: ['TypeScript', 'Node.js', 'Express', 'React Native', 'LLM APIs', 'RAG'],
+    links: [{ label: 'GitHub', href: 'https://github.com/sjain0700/chat-with-docs', primary: true }],
+    accent: 'violet',
+  },
+  {
+    id: 'opspilot-ai',
+    title: 'OpsPilot AI',
+    client: '24-hour hackathon',
+    category: 'Generative AI · Multi-agent',
+    description:
+      'Multi-agent operations tool that classifies incidents, proposes fixes, and raises Jira tickets and Slack updates.',
+    highlights: [
+      'Agents orchestrated with LangGraph',
+      'Jira and Slack API integrations, sent only after human approval',
+      'Built in a 24-hour hackathon',
+    ],
+    tech: ['Python', 'LangGraph', 'FastAPI', 'Slack API', 'Jira API'],
+    links: [{ label: 'GitHub', href: 'https://github.com/jainsunil074-oss/opspilot-ai', primary: true }],
+    accent: 'teal',
+  },
+  {
+    id: 'sj-chat-studio',
+    title: 'SJ Chat Studio',
+    client: 'AI Engineering Accelerator',
+    category: 'Generative AI · Chat app',
+    description:
+      'ChatGPT-style chat app with a Python backend and a React front end, deployed on Render.',
+    highlights: [
+      'FastAPI backend calling the OpenAI API, with keys kept on the server',
+      'Replies stream token by token',
+      'Prompt settings: system prompt, temperature and technique presets',
+    ],
+    tech: ['Python', 'FastAPI', 'React', 'OpenAI API', 'Render'],
+    // TODO: add { label: 'Live demo', href: '<Render URL>', primary: true } — repo is private.
+    accent: 'blue',
+  },
+  {
     id: 'danube-one',
     title: 'Danube One',
     client: 'Danube Properties',
@@ -155,22 +223,6 @@ export const featuredProjects = [
     link: 'https://apps.apple.com/us/app/my-danube/id6739030052',
     linkLabel: 'View on App Store',
     accent: 'blue',
-  },
-  {
-    id: 'chat-with-docs',
-    title: 'Chat-with-Docs',
-    client: 'Personal project',
-    category: 'Generative AI · RAG',
-    description:
-      'A retrieval-augmented assistant that answers questions over your own documents, running fully on a local LLM.',
-    highlights: [
-      'React Native chat app',
-      'Node.js backend with document retrieval (RAG)',
-      'Local LLM served through Ollama — no data leaves the machine',
-    ],
-    tech: ['React Native', 'Node.js', 'Ollama', 'RAG'],
-    link: null,
-    accent: 'violet',
   },
 ];
 
