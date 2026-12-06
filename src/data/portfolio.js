@@ -2,7 +2,7 @@
 
 export const profile = {
   name: 'Sunil Kumar Jain',
-  role: 'Senior Mobile Apps Engineer & Tech Lead · React Native · Hybrid · Native iOS & Android · AI',
+  role: 'Senior Mobile Apps Engineer & Tech Lead · AI Engineer · React Native · Hybrid · Native iOS & Android',
   tagline:
     '15 years building React Native apps, Flutter, native iOS, native Android and  — now with Generative AI in both the products I build and the way I build them.',
   location: 'Dubai, UAE · Open to Abu Dhabi',
